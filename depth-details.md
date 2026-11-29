@@ -4,7 +4,7 @@ In un disegno a colori piatti la profondità si costruisce **solo con i tratti e
 
 ## 1. Gerarchia dei tratti 3:2:1
 
-Contorno esterno 5–6 px (silhouette, oggetti grandi, primo piano) · forme interne 3–4 px (pieghe, tasche, giunture) · dettagli 1.5–2 px (cuciture, lacci, unghie, graffi). La forma davanti ha il contorno più grosso di quella dietro.
+Contorno esterno 5–6 px (silhouette, oggetti grandi, primo piano) · forme interne 3–4 px (pieghe, tasche, giunture) · dettagli 1.5–2 px (cuciture, lacci, unghie, graffi). La forma davanti ha il contorno più grosso di quella dietro. Dentro ogni fascia lo spessore **varia lungo la linea** (1:3 tra sottile e grosso, `pen-line.md` §1): la gerarchia decide la fascia, la pressione decide la linea.
 
 ## 2. Le quattro ombre che danno volume
 
@@ -86,3 +86,4 @@ Una schermata non è una scena: qui la profondità è **lo stack**, non la prosp
 6. **Dove va la saturazione**: nel dato (meter, traccia, stato attivo), non nel contenitore. Pannelli ocra/grigio spenti, un accento caldo dominante.
 7. **Cosa appiattisce**: ombre sfumate sotto i pannelli, riflessi sulle manopole, gradienti nei meter, bordi di spessore uguale fra pannello e controllo.
 8. **Verifica**: riduci al 50%. Se i pannelli sembrano incollati manca l'ombra di stack; se i meter non si distinguono, il tono d'ombra è troppo vicino al fondo.
+9. **Tratto a penna anche qui**: tacche lunghe 90–100% e inclinate di ±2°, un angolo su quattro che sconfina di 1–2 px, una tacca su sette fuori misura (`pen-line.md` §13).

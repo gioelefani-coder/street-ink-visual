@@ -37,4 +37,4 @@ Asfalto `#4A4C4B` · giunto/crepa `#2E3030` · cemento `#6F7175` · mattone `#8E
 
 ## Errori
 
-Pavimento senza giunti o con giunti fitti. Muro uniforme dietro il personaggio. Cielo grande e vuoto. Oggetti che fluttuano senza ombra di contatto. Lastre che convergono in due punti diversi. Ambiente più contrastato del personaggio: il fondo deve arretrare.
+Pavimento senza giunti o con giunti fitti. Muro uniforme dietro il personaggio. Cielo grande e vuoto. Oggetti che fluttuano senza ombra di contatto. Lastre che convergono in due punti diversi. Ambiente più contrastato del personaggio: il fondo deve arretrare. Giunti, mattoni e crepe tutti uguali e a spaziatura identica: variali del 10% e disegna una lastra rotta (`pen-line.md` §7).
