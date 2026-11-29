@@ -82,22 +82,26 @@ L'occhio nota la ripetizione esatta prima del dettaglio: è il primo segnale di 
 
 Se ne riconosci tre, non è finito.
 
-## 10. Come si scrive nel prompt
+## 10. Il blocco prompt (versione per il modello)
+
+I numeri in pixel di §1–§8 servono a **te** per giudicare e correggere, non al generatore: un modello di immagini ignora "3 px" e "spaziatura 4–9 px" e restituisce comunque linee uniformi. Nel prompt i numeri vanno tradotti in appigli visivi che il modello conosce.
 
 ```
-hand-inked line art: strokes taper to a point at both ends and thicken on the shadow side of each curve, corners overshoot the intersection by 3px with one corner left open by a 3px gap, slight low-frequency wobble on long lines, hatching that follows the form with uneven 4-9px spacing and stops 2px short of the outline, one visible correction stroke and one stray tick, repeated elements varied by 10%, flat fill offset 1-2px from the ink line, faint pencil underdrawing under 40% of the contour. No uniform stroke weight, no perfect symmetry, no evenly spaced repetition, no automatic 45-degree hatching, no vector-clean curves.
+hand-inked line art: brush-pen strokes that swell through the middle and taper to a point at both ends, thick on the shadow side of a curve and thin on the light side, lines overshooting each corner and crossing past it, one corner left visibly open, long confident strokes with a slow wobble, no vector-clean curves; ink hatching that follows the form (along the cylinder axis, along the edges on flat planes), uneven spacing, strokes stopping short of the outline, two crossing passes only in the deepest shadow; a faint graphite underdrawing peeking out beside some contours; flat fill slightly off-register from the ink line; repeated elements (laces, eyelets, slats, bricks, chain links) drawn one by one and varied, one of them wrong; one visible correction stroke and one stray tick; skate-zine / 90s indie comic inking with slight ink spread at the crossings.
 ```
+
+**Nel prompt non funzionano**: numeri in px, `highly detailed`, `clean lines`, `crisp vector`, `smooth curves`, `perfect`, `symmetrical`. Ognuna di queste parole riporta il risultato verso il disegno tecnico. I numeri restano nelle tabelle, come criteri di verifica.
 
 ## 11. Correzioni
 
 | Problema | Aggiungi |
 |---|---|
-| Linea da vettoriale | `tapered brush strokes, thick on the shadow side, thin at the ends, no vector-clean curves` |
-| Disegno rigido | `corners overshooting, one corner left open, slight low-frequency wobble` |
-| Troppo pulito, "generato" | `one visible correction stroke, one stray tick, fill offset 1-2px, faint pencil underdrawing` |
-| Ripetizioni clonate | `repeated elements varied by 10%, one element out of line` |
-| Ombreggiature piatte | `hatching follows the form, uneven 4-9px spacing, stops 2px short of the outline` |
-| Tremolio sbagliato (nervoso) | `low-frequency wobble only, long strokes, no jitter` |
+| Linea da vettoriale | `brush-pen strokes, thick on the shadow side, thin at the ends, no vector-clean curves` |
+| Disegno rigido | `lines overshooting each corner, one corner left open, slow wobble on long strokes` |
+| Troppo pulito, "generato" | `one visible correction stroke, one stray tick, off-register fill, faint graphite underdrawing` |
+| Ripetizioni clonate | `repeated elements drawn one by one and varied, one of them wrong` |
+| Ombreggiature piatte | `hatching follows the form, uneven spacing, stops short of the outline` |
+| Tremolio sbagliato (nervoso) | `long confident strokes with a slow wobble, no jitter` |
 | Troppa imperfezione | tienine 2–4 per disegno, solo sul punto focale |
 
 ## 12. Applicazione per livello

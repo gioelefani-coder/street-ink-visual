@@ -1,6 +1,6 @@
 ---
 name: street-ink-visual
-description: Cartone animato a inchiostro con cel shading, cultura sneaker/street anni '90: quattro livelli di tratto a penna (spessore modulato, angoli che sconfinano), colori piatti, ambiente street a tre strati, ombre geometriche nette, catalogo e budget dei dettagli per arrivare al massimo livello. Per illustrazioni, card, poster, loghi, icone, etichette, social, merch, UI.
+description: Cartone animato a inchiostro con cel shading, cultura sneaker/street anni '90: quattro livelli di tratto a penna (spessore modulato, angoli che sconfinano), gerarchia dei valori e dell'occhio, colori piatti, ambiente street a tre strati, ombre geometriche nette, catalogo e budget dei dettagli. Per illustrazioni, card, poster, loghi, icone, etichette, social, merch, UI.
 ---
 
 # Street Ink Visual
@@ -9,8 +9,7 @@ Cartone animato a inchiostro con cel shading, cultura sneaker/street anni '90. U
 
 ## 1. Identità
 
-- **Contorno nero pieno e chiuso**, 3–5 px su 1000 px.
-- **Tratto a penna**: lo spessore varia **lungo** la linea (entrata e uscita a punta, pieno sul lato in ombra), gli angoli sconfinano di 2–5 px, un angolo su quattro resta aperto (`pen-line.md` §1–2).
+- **Contorno nero pieno**, 3–5 px su 1000 px, con lo spessore che varia lungo la linea (entrata e uscita a punta, pieno sul lato in ombra); gli angoli sconfinano di 2–5 px e uno su quattro resta aperto (`pen-line.md` §1–2).
 - **Cel shading a tre toni**: base, ombra piena a bordo netto, luce bianca. Niente gradienti o blur.
 - **Colore piatto e saturo**, max 5 colori + nero e bianco.
 - **Nessuna texture sovrapposta**: niente kraft, retino, crepe, timbri, fotocopia. La texture si disegna a linea, non si incolla.
@@ -38,7 +37,8 @@ Icona 2–3 px / 2 colori · Logo 3–4 px / 2–3 · UI 2–3 px / 3–4 · Ill
 3. **Inquadratura alta** (45–90°) per le scene; frontale per le tavole.
 4. **3–6 oggetti a terra** che raccontano la storia.
 5. **Un'ombra sola**: direzione unica, forma geometrica, stesso tono.
-6. **Cornice**: nessuna o bordo nero netto.
+6. **Un eroe solo**: un fuoco, 2–3 secondi piani, dettaglio e contrasto concentrati lì e dimezzati ai bordi (`eye-appeal.md` §2).
+7. **Cornice**: nessuna o bordo nero netto.
 
 ## 5. Ambiente street
 
@@ -58,7 +58,7 @@ Vocabolario e ricette in `street-environment.md`.
 1. **Gerarchia 3:2:1**: contorno 5–6 px, forme interne 3–4 px, dettagli 1.5–2 px — e dentro ogni fascia lo spessore varia lungo la linea, con rapporto 1:3 tra minimo e massimo (`pen-line.md` §1).
 2. **Ombra di contatto**: ellisse nera piena sotto ogni oggetto.
 3. **Occlusione**: mezzaluna netta dove due forme si toccano (collo, ascelle, orlo, dita, suola).
-4. **Sovrapposizione**: forma davanti più grossa, doppia linea all'incrocio.
+4. **Sovrapposizione**: forma davanti più grossa, doppia linea all'incrocio, mai tangenti (`eye-appeal.md` §3).
 5. **Luce di bordo**: bianco 2–3 px sul lato luce.
 6. **Primo piano tagliato** in controluce.
 7. **Prospettiva a un punto**: orizzonte a 1/3, mai sfocatura.
@@ -86,15 +86,16 @@ Sempre composto a parte: genera `no text, no lettering` e aggiungi titoli ed eti
 Grammatica ed esempi in `prompting.md`. Struttura: chi fa cosa + inquadratura + primo piano tagliato + livelli di tratto + colore piatto + un tono d'ombra a bordo netto + ombre portate geometriche con stessa direzione + luci bianche e ombre di contatto + occlusione a collo e ascelle + proporzioni tozze + 3–6 oggetti + ambiente a tre strati + lista dei segni per oggetto + palette + formato + nessun testo.
 **Negativi fissi**: `no gradients, no soft shadows, no blurred edges, no texture overlay, no halftone dots, no 3D, no text, no empty floor`.
 **Negativi di tratto**: `no uniform stroke weight, no vector-clean curves, no perfect symmetry, no evenly spaced repetition, no automatic 45-degree hatching` (`pen-line.md` §10).
+**Blocchi pronti**: tratto in `pen-line.md` §10, composizione in `eye-appeal.md` §9. I numeri in pixel non vanno nel prompt: sono criteri di verifica.
 
 ## 11. Anti-pattern
 
 Gradienti, blur, glow, ombre morbide, 3D. Kraft, retino, crepe, timbri. Colori spenti. Proporzioni realistiche. **Ambiente vuoto** o tratti uguali. **Ombre sfumate**. **Oggetti lisci senza segni**. **Micro-segni sul contorno** o dettaglio uniforme ai bordi. Dettagli casuali. Testo generato, watermark, contorno assente.
-**Tell dell'automatismo**: spessore costante, angoli chiusi a filo, cerchi geometrici, spaziatura identica nelle ripetizioni, tratteggio a 45° che riempie tutto, simmetria speculare, tutto centrato (`pen-line.md` §9).
+**Tell dell'automatismo**: spessore costante, angoli chiusi a filo, cerchi geometrici, spaziatura identica nelle ripetizioni, tratteggio a 45° che riempie tutto, simmetria speculare, tutto centrato (`pen-line.md` §9); valori appiattiti, dettaglio uniforme ai bordi, oggetti che fluttuano, tangenti, colore sparso in parti uguali (`eye-appeal.md` §8).
 
 ## 12. Workflow
 
-1. Supporto, soggetto, tipo, livello di dettaglio, palette. 2. Scena in una frase. 3. Tre strati. 4. 3–6 oggetti, segni per oggetto dal catalogo, micro-segni dal budget. 5. Genera, correggi, verifica: quattro livelli di tratto, colori piatti, ombre nette, nessuna texture incollata, ambiente non vuoto, densità che sale verso il fuoco. 6. **Passata di mano**: apri un angolo su quattro, sconfinamento di 2–5 px, riempimento sfalsato di 1–2 px, ripetizioni variate del 5–15%, 2–4 firme di mano sul punto focale. 7. Consegna con una riga di specifica.
+1. Supporto, soggetto, tipo, livello di dettaglio, palette. 2. Scena in una frase. 3. Tre strati. 4. 3–6 oggetti, segni per oggetto dal catalogo, micro-segni dal budget. 5. Genera, correggi, verifica: quattro livelli di tratto, colori piatti, ombre nette, nessuna texture incollata, ambiente non vuoto, densità che sale verso il fuoco. 6. **Passata di mano**: apri un angolo su quattro, sconfinamento di 2–5 px, riempimento sfalsato di 1–2 px, ripetizioni variate, 2–4 firme di mano sul punto focale. 7. **Passata dell'occhio**: schiocco al 5%, silhouette nera, tre valori, densità ai bordi dimezzata, un nero e un bianco soli (`eye-appeal.md` §7). 8. Consegna con una riga di specifica.
 
 ## 13. Character card
 
@@ -103,3 +104,7 @@ Anagrafica, statistiche e griglia non si generano in un colpo solo (test reale: 
 ## 14. Tratto a penna
 
 `pen-line.md` è il livello che decide se il disegno sembra fatto a mano o generato: spessore modulato e affusolato, angoli che sconfinano, un angolo su quattro aperto, oscillazione lenta, due inchiostri e una matita, tratteggio che segue la forma, ripetizioni mai clonate, 2–4 firme di mano. Vale per illustrazioni, poster e UI.
+
+## 15. Occhio
+
+`eye-appeal.md` è il livello che decide se l'immagine è accattivante: tre valori soli, un eroe con tutto il contrasto concentrato, silhouette leggibile piena, tre scale di forma, pieno e vuoto alternati, asimmetria, un oggetto che contraddice e un testimone. Prima si guarda al 5%, poi si legge il dettaglio.
